@@ -1,0 +1,4 @@
+Name: Karim  
+Age: 22  
+Marks: 88  
+Salary: 30000
